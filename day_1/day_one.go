@@ -33,7 +33,7 @@ func DayOne() {
 			seen[n] += 1
 		}
 	}
-freq := seen
+	freq := seen
 	keys := make([]int, 0, len(freq))
 	for k := range freq {
 		keys = append(keys, k)
@@ -55,7 +55,9 @@ freq := seen
 
 	// Multiply the top three values
 	product := keys[0] * keys[1] * keys[2]
+	n := len(keys)
+	lestCommonProduct := keys[n-1] * keys[n-2] * keys[n-3]
 	fmt.Println("Top 3:", keys[:3], "Product:", product)
-	
+	fmt.Println("Bottom 3:", keys[n-3:], "Least Common Product:", lestCommonProduct)
 
 }

@@ -1,7 +1,8 @@
 package main
 
-import "fmt"
+import day_one "github.com/Nashkim254/advent_of_code_2026/day_1"
+
 
 func main() {
-	fmt.Println("Hello Advent of Code")
+	day_one.DayOne()
 }
